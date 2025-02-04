@@ -40,3 +40,15 @@
 .read-the-docs {
   color: #888;
 }
+
+.red{
+  background: rgb(235, 85, 85)
+}
+
+.green {
+  background: lightgreen;
+} 
+
+.yellow{
+  background-color: lightsalmon;
+}
