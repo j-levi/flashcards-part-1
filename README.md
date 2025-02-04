@@ -1,14 +1,7 @@
----
-
 # WEB102 Project 2: **Flashcards! Part 1**
-
 Submitted by: **James Levi**
-
 **Flashcards! Part 1** is a React web application that allows users to study using flashcards with pairs of items (questions and answers). Users can study cards in a randomized order, flip them to see the answer, and enjoy dynamic styles for each card.
-
-Time spent: **5 hours** in total
-
----
+Time spent: **8 hours** in total
 
 ## Required Features
 
